@@ -7,7 +7,7 @@ The documentation for this project has been captured as a set of blog posts wher
 
 * [Part I Stating the plan](https://medium.com/@aman_garg/building-unit-of-work-support-for-jdbi-in-dropwizard-1e6fafbf46d6?sk=49d5887a33060e124130d3fc47803a9a)
 
-* [Part II JDBI Handle Managers, Proxies, Event Listeners and Aspects] (https://medium.com/@aman_garg/building-unit-of-work-support-for-jdbi-in-dropwizard-part-ii-4857ca6c48cf)
+* [Part II JDBI Handle Managers, Proxies, Event Listeners and Aspects](https://medium.com/@aman_garg/building-unit-of-work-support-for-jdbi-in-dropwizard-part-ii-4857ca6c48cf)
 
 * Part III Implementing JDBI Handle Managers
 
