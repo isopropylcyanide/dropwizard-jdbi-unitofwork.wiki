@@ -9,7 +9,7 @@ The documentation for this project has been captured as a set of blog posts wher
 
 * [Part II JDBI Handle Managers, Proxies, Event Listeners and Aspects](https://medium.com/@aman_garg/building-unit-of-work-support-for-jdbi-in-dropwizard-part-ii-4857ca6c48cf)
 
-* Part III Implementing JDBI Handle Managers
+* [Part III Implementing JDBI Handle Managers](https://medium.com/@aman_garg/building-unit-of-work-support-for-jdbi-in-dropwizard-part-iii-d9d0b1e245c3)
 
 <hr>
 <strong>Sequence of Execution</strong>
